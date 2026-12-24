@@ -65,6 +65,9 @@ Successfully implemented a CI/CD pipeline that automates Java application build 
 ### 5. GitHub Repository
 ![GitHub Repository](screenshots/GitHub%20Repository.png)
 
+## Architecture Diagram
+![Jenkins CI/CD Architecture](screenshots/Architecture.png)
+
 ## Author
 Mohammed Ammar Iqbal Ahmed
 
