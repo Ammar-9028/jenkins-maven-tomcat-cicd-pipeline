@@ -46,6 +46,23 @@ Jenkins checks out the latest code, builds the application using Maven, and depl
 ## Project Outcome
 Successfully implemented a CI/CD pipeline that automates Java application build and deployment on AWS EC2.
 
+## Screenshots
+
+### 1. Jenkins Dashboard
+![Jenkins Dashboard](screenshots/01-jenkins-dashboard.png)
+
+### 2. Pipeline Stages
+![Pipeline Stages](screenshots/02-pipeline-stages.png)
+
+### 3. Jenkins Console Output
+![Console Output](screenshots/03-console-output.png)
+
+### 4. Running Application
+![Running Application](screenshots/04-running-application.png)
+
+### 5. GitHub Repository
+![GitHub Repository](screenshots/05-github-repository.png)
+
 ## Author
 Mohammed Ammar Iqbal Ahmed
 
